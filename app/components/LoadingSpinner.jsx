@@ -13,7 +13,7 @@ export default function LoadingSpinner() {
         </div>
         
         <p className="text-white text-lg font-semibold">Loading Movie Details...</p>
-        <p className="text-gray-400 text-sm mt-2">Please wait while we fetch the information</p>
+        <p className="text-gray-400 text-sm mt-2">Please wait while we fetch the information </p>
       </div>
     </div>
   );
