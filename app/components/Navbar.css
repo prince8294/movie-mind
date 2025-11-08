@@ -1,0 +1,215 @@
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Orbitron:wght@400;700;900&display=swap');
+
+/* Navbar Styles */
+.navbar-container {
+  font-family: 'Poppins', sans-serif;
+}
+
+.logo-text {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 900;
+  font-size: 2rem;
+  background: linear-gradient(135deg, #ff0000, #ff6b6b, #ff0000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0 0 30px rgba(255, 0, 0, 0.5);
+  letter-spacing: 1px;
+}
+
+.logo-text:hover {
+  background: linear-gradient(135deg, #ff6b6b, #ff0000, #ff6b6b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Navbar Background with Glass Effect */
+.navbar-glass {
+  background: rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Search Input Styling */
+.search-input {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.search-input:focus {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: #ff0000;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+}
+
+/* Dropdown Styles with Higher Z-Index */
+.genres-dropdown {
+  background: rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  z-index: 1000; /* Higher z-index */
+}
+
+.search-results-dropdown {
+  background: rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  z-index: 1000; /* Higher z-index */
+}
+
+/* Hide scrollbar completely */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Genre Items Hover Effect */
+.genre-item {
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+}
+
+.genre-item:hover {
+  background: linear-gradient(90deg, rgba(255, 0, 0, 0.1), transparent);
+  border-left-color: #ff0000;
+  transform: translateX(5px);
+}
+
+/* Search Result Items */
+.search-result-item {
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+}
+
+.search-result-item:hover {
+  background: linear-gradient(90deg, rgba(255, 0, 0, 0.1), transparent);
+  border-left-color: #ff0000;
+}
+
+/* Button Styles */
+.genre-button {
+  background: linear-gradient(135deg, #ff0000, #ff6b6b);
+  transition: all 0.3s ease;
+}
+
+.genre-button:hover {
+  background: linear-gradient(135deg, #ff6b6b, #ff0000);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 0, 0, 0.4);
+}
+
+/* Loading Animation */
+.loading-spinner {
+  border: 2px solid transparent;
+  border-top: 2px solid #ff0000;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .logo-text {
+    font-size: 1.5rem;
+  }
+  
+  .search-input {
+    font-size: 14px;
+  }
+}
+
+/* Mobile Search Specific Styles */
+@media (max-width: 600px) {
+  .mobile-search-open {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.98);
+    z-index: 1001;
+  }
+  
+  .mobile-search-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.98);
+    padding: 1rem;
+    z-index: 1001;
+  }
+}
+
+/* Overlay for dropdown click outside */
+.dropdown-overlay {
+  z-index: 999; /* Below dropdown but above everything else */
+}
+
+/* Mobile Search Icon Animation */
+@media (max-width: 600px) {
+  .search-icon {
+    transition: all 0.3s ease;
+  }
+  
+  .search-icon:hover {
+    color: #ff0000;
+    transform: scale(1.1);
+  }
+}
+
+
+
+
+
+
+
+
+
+/* Mobile Search Icon Styles */
+.mobile-search-icon {
+  background: linear-gradient(135deg, #ff0000, #ff6b6b);
+  transition: all 0.3s ease;
+}
+
+.mobile-search-icon:hover {
+  background: linear-gradient(135deg, #ff6b6b, #ff0000);
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(255, 0, 0, 0.3);
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 600px) {
+  .logo-text {
+    font-size: 1.4rem;
+  }
+  
+  .genre-button {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .genre-button svg {
+    width: 0.875rem;
+    height: 0.875rem;
+  }
+}
+
+/* Ensure desktop search remains unchanged */
+@media (min-width: 601px) {
+  .search-input {
+    font-size: 1rem;
+  }
+}

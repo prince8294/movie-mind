@@ -1,0 +1,74 @@
+
+/* Hide scrollbar for ALL browsers - COMPLETELY HIDDEN */
+.scrollbar-hide {
+  -ms-overflow-style: none !important;  /* Internet Explorer 10+ */
+  scrollbar-width: none !important;  /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none !important;  /* Safari and Chrome */
+}
+
+/* Ensure scrollbar is hidden on all elements with scrollbar-hide class */
+.scrollbar-hide * {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+
+.scrollbar-hide *::-webkit-scrollbar {
+  display: none !important;
+}
+
+/* Smooth scrolling */
+.scroll-smooth {
+  scroll-behavior: smooth;
+}
+
+/* Additional CSS to force hide scrollbars globally for horizontal scroll containers */
+.overflow-x-auto {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+
+.overflow-x-auto::-webkit-scrollbar {
+  display: none !important;
+}
+
+/* Hover effect for scroll buttons */
+.scroll-button {
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Hero section transitions */
+.hero-transition-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.hero-transition-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 500ms ease-in-out, transform 500ms ease-in-out;
+}
+
+/* Mobile responsive improvements */
+@media (max-width: 768px) {
+  .scrollbar-hide {
+    -ms-overflow-style: none !important;
+    scrollbar-width: none !important;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none !important;
+  }
+}
+
+
+
+
+
+
+
+
+
